@@ -1,4 +1,3 @@
-# Coffe-Espresso
 # ☕ Coffee Espresso Website
 
 A modern and responsive coffee shop website built with **HTML, CSS, and JavaScript**. It showcases a professional landing page with a menu, products, customer reviews, and contact information.
